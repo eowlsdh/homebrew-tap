@@ -1,6 +1,6 @@
 cask "tokenpilot" do
-  version "1.1.0"
-  sha256 "e1705156338e46eec5287ea7a9aa1000db8c8c9967a12a8713a225a0b405f244"
+  version "1.1.1"
+  sha256 "46ed19e5e5b3b84c5fc703a1f9289a0e6e17af0faebbd85f3acdb7a80fbd48e8"
 
   url "https://github.com/eowlsdh/TokenPilot/releases/download/v#{version}/TokenPilot.zip"
   name "TokenPilot"
